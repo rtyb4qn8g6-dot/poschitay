@@ -1,6 +1,7 @@
 // Кэш для работы калькуляторов без интернета. При изменении файлов увеличьте версию.
-const CACHE = "poschitay-v37";
+const CACHE = "poschitay-v38";
 const FILES = [
+  "khod-dlya-shtor",
   "metodiki",
   "photo-math", "assets/photo-math.js?v=4", "assets/photo-math-ui.js?v=4", "assets/photo-math.css?v=5",
   "summa-arifmeticheskoy-progressii", "vzveshennyy-ball", "rasstoyanie-po-masshtabu", "gradusy-v-radiany", "plotnost-veshchestva", "ravnovesie-rychaga", "massovaya-dolya-rastvora",
